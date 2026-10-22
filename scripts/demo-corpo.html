@@ -1,0 +1,211 @@
+<header class="aya-cab">
+  <div class="aya-cab__interno">
+    <div class="aya-cab__marca">
+      <img class="aya-cab__logo" src="{{BASE}}logo/aya-arvore-128.webp" width="87" height="128" alt="AyA">
+      <div class="aya-cab__nomes">
+        <span class="aya-cab__aya">AyA</span>
+        <h1 class="aya-cab__app">aya-kit</h1>
+      </div>
+    </div>
+    <span class="aya-selo">Programa Ramificar</span>
+  </div>
+</header>
+
+<main class="aya-container demo-pilha">
+  <section class="demo-intro">
+    <p class="aya-sobretitulo">aya-kit 1.0.0</p>
+    <h2>Identidade institucional dos apps da AyA</h2>
+    <p class="aya-suave aya-texto-largura">Base para apps feitos pela AyA com um profissional colaborador e para os apps institucionais. Tom acolhedor, leitura calma, vidro sobre café ou linho, e a assinatura em rose gold.</p>
+    <div class="aya-linha" role="group" aria-label="Tema">
+      <button type="button" class="aya-botao" id="tema-cafe" aria-pressed="true">Tema café (escuro)</button>
+      <button type="button" class="aya-botao aya-botao--secundario" id="tema-linho" aria-pressed="false">Tema linho (claro)</button>
+    </div>
+  </section>
+
+  <section>
+    <h3>Paleta</h3>
+    <div class="demo-paleta">
+      <figure><span style="background:#171113"></span><figcaption>Grafite<br><code>#171113</code></figcaption></figure>
+      <figure><span style="background:#241812"></span><figcaption>Café<br><code>#241812</code></figcaption></figure>
+      <figure><span style="background:#4a382f"></span><figcaption>Café claro<br><code>#4a382f</code></figcaption></figure>
+      <figure><span style="background:#620524"></span><figcaption>Bordô<br><code>#620524</code></figcaption></figure>
+      <figure><span style="background:#c9958a"></span><figcaption>Rose gold<br><code>#c9958a</code></figcaption></figure>
+      <figure><span style="background:#eab597"></span><figcaption>Champagne<br><code>#eab597</code></figcaption></figure>
+      <figure><span style="background:#535844"></span><figcaption>Verde musgo<br><code>#535844</code></figcaption></figure>
+      <figure><span style="background:#fbf5ef"></span><figcaption>Linho<br><code>#fbf5ef</code></figcaption></figure>
+    </div>
+    <p class="aya-discreto">Para texto, use sempre os tokens semânticos (<code>--aya-texto</code>, <code>--aya-destaque</code>…), que já passam no contraste AA nos dois temas.</p>
+  </section>
+
+  <section>
+    <h3>Tipografia</h3>
+    <div class="aya-cartao aya-pilha">
+      <p class="aya-sobretitulo">Títulos · Philosopher</p>
+      <p class="demo-titulo">Cuidado que cria raízes.</p>
+      <p class="aya-sobretitulo">Texto · Mulish</p>
+      <p class="aya-texto-largura">Escreva com calma. Aqui você pode registrar o que sente, no seu tempo, e voltar quando quiser. Nada do que você escreve sai deste aparelho.</p>
+      <p class="aya-sobretitulo">Assinatura · Alex Brush</p>
+      <p class="aya-assinatura">com carinho, equipe AyA</p>
+    </div>
+  </section>
+
+  <section>
+    <h3>Componentes</h3>
+    <div class="aya-grade">
+      <div class="aya-cartao">
+        <p class="aya-sobretitulo">Cartão de vidro</p>
+        <h4 class="demo-h4">Seu momento de hoje</h4>
+        <p class="aya-suave">Uma pergunta por vez, sem pressa.</p>
+        <div class="aya-progresso" role="progressbar" aria-label="Progresso da trilha" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"><span style="width:40%"></span></div>
+        <p class="aya-discreto">Etapa 2 de 5</p>
+      </div>
+      <div class="aya-cartao aya-cartao--vinho">
+        <p class="aya-sobretitulo">Cartão vinho</p>
+        <h4 class="demo-h4">Para momentos de destaque</h4>
+        <p class="aya-suave">Use pouco: uma vez por tela, no máximo.</p>
+        <div class="aya-linha"><span class="aya-selo">Novo</span><span class="aya-selo">Gratuito</span></div>
+      </div>
+    </div>
+
+    <div class="aya-cartao aya-pilha demo-espaco">
+      <div class="aya-linha">
+        <button type="button" class="aya-botao">Continuar</button>
+        <button type="button" class="aya-botao aya-botao--secundario">Voltar</button>
+        <button type="button" class="aya-botao aya-botao--texto">Pular esta pergunta</button>
+      </div>
+      <div class="aya-campo">
+        <label for="demo-nome">Como você gostaria de ser chamado(a)?</label>
+        <input id="demo-nome" type="text" placeholder="Um nome ou apelido">
+        <span class="aya-ajuda">Opcional. Fica só neste aparelho.</span>
+      </div>
+      <div class="aya-campo">
+        <label for="demo-texto">O que está mais presente em você agora?</label>
+        <textarea id="demo-texto" placeholder="Escreva livremente"></textarea>
+      </div>
+      <fieldset class="aya-escala">
+        <legend>Quanto isso pesa hoje, de 0 a 4?</legend>
+        <label><input type="radio" name="demo-escala" id="esc-0" value="0"><span>0</span></label>
+        <label><input type="radio" name="demo-escala" id="esc-1" value="1"><span>1</span></label>
+        <label><input type="radio" name="demo-escala" id="esc-2" value="2" checked><span>2</span></label>
+        <label><input type="radio" name="demo-escala" id="esc-3" value="3"><span>3</span></label>
+        <label><input type="radio" name="demo-escala" id="esc-4" value="4"><span>4</span></label>
+      </fieldset>
+    </div>
+
+    <div class="aya-pilha demo-espaco">
+      <div class="aya-aviso"><span><strong>Conteúdo informativo.</strong> Não substitui o acompanhamento profissional.</span></div>
+      <div class="aya-aviso aya-aviso--sucesso"><span><strong>Salvo.</strong> Seu registro ficou guardado neste aparelho.</span></div>
+      <div class="aya-aviso aya-aviso--alerta"><span><strong>Se você está em risco agora,</strong> ligue para o CVV 188 (gratuito, 24h) ou para o SAMU 192.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Dentro do AyAClin (modo embutido)</h3>
+    <p class="aya-suave aya-texto-largura">Na moldura do AyAClin o nome do app já aparece acima, então o cabeçalho fica compacto sozinho: logo pequena, AyA e o selo do programa.</p>
+    <div class="aya-embutido demo-moldura">
+      <header class="aya-cab">
+        <div class="aya-cab__interno">
+          <div class="aya-cab__marca">
+            <img class="aya-cab__logo" src="{{BASE}}logo/aya-arvore-64.webp" width="44" height="64" alt="AyA">
+            <div class="aya-cab__nomes">
+              <span class="aya-cab__aya">AyA</span>
+              <span class="aya-cab__app">Nome do app</span>
+            </div>
+          </div>
+          <span class="aya-selo">Programa Ramificar</span>
+        </div>
+      </header>
+    </div>
+  </section>
+
+  <section>
+    <h3>Armazenamento local</h3>
+    <p class="aya-suave aya-texto-largura">Cada app grava só sob o próprio prefixo (<code>aya.&lt;app&gt;.v1.</code>). O backup leva só os dados daquele app e o importar recusa arquivo de outro app.</p>
+    <div class="aya-cartao aya-pilha">
+      <div class="aya-campo">
+        <label for="st-nota">Anotação de teste</label>
+        <input id="st-nota" type="text" placeholder="Escreva algo e salve">
+      </div>
+      <div class="aya-linha">
+        <button type="button" class="aya-botao" id="st-salvar">Salvar</button>
+        <button type="button" class="aya-botao aya-botao--secundario" id="st-exportar">Gerar backup</button>
+        <button type="button" class="aya-botao aya-botao--secundario" id="st-importar">Restaurar do texto</button>
+        <button type="button" class="aya-botao aya-botao--texto" id="st-outro">Testar backup de outro app</button>
+      </div>
+      <div class="aya-campo">
+        <label for="st-backup">Backup (JSON)</label>
+        <textarea id="st-backup" spellcheck="false"></textarea>
+      </div>
+      <p id="st-msg" class="aya-discreto" role="status">Exemplo: os dados ficam só neste navegador.</p>
+    </div>
+  </section>
+
+  <section>
+    <h3>Rodapé com colaboração</h3>
+    <p class="aya-discreto">Exemplo de preenchimento. Os nomes entre colchetes são marcadores.</p>
+  </section>
+</main>
+
+<footer class="aya-rodape" aria-label="Créditos e informações (exemplo com colaborador)">
+  <div class="aya-rodape__interno">
+    <div class="aya-rodape__topo">
+      <img class="aya-rodape__logo" src="{{BASE}}logo/aya-arvore-64.webp" width="44" height="64" alt="">
+      <span class="aya-rodape__app">[Nome do app]</span>
+    </div>
+    <div class="aya-rodape__creditos">
+      <p><span class="aya-rodape__papel">Idealização, desenvolvimento e responsabilidade técnica</span><strong>Alanne Raquel Fragoso de Farias</strong>, psicóloga (CRP 13/9646)</p>
+      <p><span class="aya-rodape__papel">Colaboração e revisão de conteúdo</span><strong>[Nome do profissional]</strong>, [profissão] ([conselho e número])</p>
+      <p><span class="aya-rodape__papel">Parceria institucional</span><strong>[Nome da instituição]</strong></p>
+    </div>
+    <p>Disponível no Programa Ramificar da AyA Clínica Integrada.</p>
+    <p>Material informativo e de apoio. Não substitui avaliação, diagnóstico ou acompanhamento profissional, e não oferece promessa de cura ou de resultado.</p>
+    <p>Conteúdo e interface elaborados com auxílio de ferramentas de inteligência artificial e revisados pelos profissionais responsáveis.</p>
+    <p>Seus dados ficam só neste aparelho. Nada do que você escreve é enviado à AyA nem a terceiros. Se você exportar um arquivo, ele levará o que você escreveu: guarde-o com cuidado.</p>
+    <p class="aya-rodape__crise">Em sofrimento intenso ou risco? <a href="tel:188">CVV 188</a> (gratuito, 24h) · <a href="tel:192">SAMU 192</a> · ou a emergência mais próxima.</p>
+    <p class="aya-rodape__versao">Versão 1.0.0 · revisado em out/2026 · aya-kit 1.0.0</p>
+    <p class="aya-rodape__versao">© 2026 Alanne Raquel Fragoso de Farias. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="{{BASE}}js/aya-storage.js"></script>
+<script>
+(function () {
+  var raiz = document.documentElement;
+  var bCafe = document.getElementById('tema-cafe');
+  var bLinho = document.getElementById('tema-linho');
+  function tema(t) {
+    raiz.setAttribute('data-aya-tema', t);
+    var cafe = t === 'cafe';
+    bCafe.setAttribute('aria-pressed', String(cafe));
+    bLinho.setAttribute('aria-pressed', String(!cafe));
+    bCafe.classList.toggle('aya-botao--secundario', !cafe);
+    bLinho.classList.toggle('aya-botao--secundario', cafe);
+  }
+  bCafe.addEventListener('click', function () { tema('cafe'); });
+  bLinho.addEventListener('click', function () { tema('linho'); });
+
+  var store = AyaStorage.criar({ app: 'aya-kit-demo', versaoApp: '1.0.0' });
+  store.mostrarAviso(document.querySelector('main'));
+  var nota = document.getElementById('st-nota');
+  var area = document.getElementById('st-backup');
+  var msg = document.getElementById('st-msg');
+  nota.value = store.get('nota', '') || '';
+  document.getElementById('st-salvar').addEventListener('click', function () {
+    store.set('nota', nota.value);
+    msg.textContent = 'Salvo neste navegador.';
+  });
+  document.getElementById('st-exportar').addEventListener('click', function () {
+    area.value = store.exportarTexto();
+    msg.textContent = 'Backup gerado abaixo. Num app, o botão baixa o arquivo .json.';
+  });
+  document.getElementById('st-importar').addEventListener('click', function () {
+    var r = store.importar(area.value);
+    msg.textContent = r.mensagem;
+    if (r.ok) nota.value = store.get('nota', '') || '';
+  });
+  document.getElementById('st-outro').addEventListener('click', function () {
+    area.value = JSON.stringify({ formato: 'aya-backup', app: 'balanca-da-decisao', dados: { decisoes: [] } }, null, 2);
+    msg.textContent = store.importar(area.value).mensagem;
+  });
+})();
+</script>

@@ -1,0 +1,29 @@
+<!-- aya-kit 1.0.0 — cabeçalho
+     1) No <head>, ANTES de qualquer CSS, cole o bloco "HEAD" abaixo (decide o modo
+        embutido antes da primeira pintura, sem piscar).
+     2) Logo depois de <body class="aya">, cole o bloco "CABEÇALHO".
+     3) Troque só o texto marcado com [NOME DO APP] e, se preciso, o programa.
+     Requer tokens.css e aya-components.css. Caminhos relativos à raiz do app. -->
+
+<!-- ===== HEAD ===== -->
+<script>/* aya-kit: modo embutido */try{if(window.self!==window.top){document.documentElement.classList.add('aya-embutido')}}catch(e){document.documentElement.classList.add('aya-embutido')}</script>
+<link rel="icon" href="logo/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="aya-components.css">
+<!-- ===== /HEAD ===== -->
+
+<!-- ===== CABEÇALHO ===== -->
+<header class="aya-cab">
+  <div class="aya-cab__interno">
+    <div class="aya-cab__marca">
+      <img class="aya-cab__logo" src="logo/aya-arvore-128.webp" width="87" height="128" alt="AyA">
+      <div class="aya-cab__nomes">
+        <span class="aya-cab__aya">AyA</span>
+        <h1 class="aya-cab__app">[NOME DO APP]</h1>
+      </div>
+    </div>
+    <span class="aya-selo">Programa Ramificar</span>
+  </div>
+</header>
+<!-- ===== /CABEÇALHO ===== -->

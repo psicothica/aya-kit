@@ -1,0 +1,205 @@
+/* aya-kit 1.0.0 — tokens.css
+ * Identidade institucional AyA para os apps do AyAEcoSystem.
+ * Copie este arquivo junto com a pasta fonts/ (mesmo nível).
+ * Temas: "cafe" (escuro, padrão) e "linho" (claro).
+ *   <html data-aya-tema="linho"> ativa o tema claro.
+ * Nenhuma requisição externa: fontes locais, sem CDN.
+ * Contraste: ver docs/contraste.md (todas as combinações de texto abaixo passam AA).
+ */
+
+/* ---------- Fontes locais (SIL OFL 1.1, licenças em fonts/) ---------- */
+@font-face { font-family: 'Philosopher'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/philosopher-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Philosopher'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/philosopher-latin-ext-400-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Philosopher'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('fonts/philosopher-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Philosopher'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('fonts/philosopher-latin-ext-700-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+
+@font-face { font-family: 'Mulish'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/mulish-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Mulish'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/mulish-latin-ext-400-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Mulish'; font-style: italic; font-weight: 400; font-display: swap;
+  src: url('fonts/mulish-latin-400-italic.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Mulish'; font-style: italic; font-weight: 400; font-display: swap;
+  src: url('fonts/mulish-latin-ext-400-italic.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Mulish'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('fonts/mulish-latin-600-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Mulish'; font-style: normal; font-weight: 600; font-display: swap;
+  src: url('fonts/mulish-latin-ext-600-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Mulish'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('fonts/mulish-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Mulish'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('fonts/mulish-latin-ext-700-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+
+@font-face { font-family: 'Alex Brush'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/alex-brush-latin-400-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Alex Brush'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('fonts/alex-brush-latin-ext-400-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+
+/* ---------- Tokens fixos (iguais nos dois temas) ---------- */
+:root {
+  /* Paleta da marca (referência; para texto use os tokens semânticos abaixo) */
+  --aya-grafite: #171113;
+  --aya-grafite-medio: #404140;
+  --aya-cafe: #241812;
+  --aya-cafe-claro: #4a382f;
+  --aya-bordo: #620524;
+  --aya-champagne: #eab597;
+  --aya-rose: #c9958a;          /* cobre / rose gold: assinatura */
+  --aya-musgo: #535844;
+  --aya-perola: #fffaf6;
+
+  /* Tipografia */
+  --aya-font-titulo: 'Philosopher', Georgia, 'Times New Roman', serif;
+  --aya-font-texto: 'Mulish', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --aya-font-assinatura: 'Alex Brush', 'Brush Script MT', cursive;
+
+  --aya-fs-xs: 0.8125rem;   /* 13px — só legendas e rodapé */
+  --aya-fs-sm: 0.9375rem;   /* 15px */
+  --aya-fs-base: 1.0625rem; /* 17px — texto corrido acolhedor */
+  --aya-fs-lg: 1.25rem;
+  --aya-fs-xl: 1.625rem;
+  --aya-fs-2xl: 2.125rem;
+  --aya-fs-3xl: 2.75rem;
+  --aya-lh-texto: 1.65;
+  --aya-lh-titulo: 1.15;
+
+  /* Espaço, raio, sombra */
+  --aya-esp-1: 4px; --aya-esp-2: 8px; --aya-esp-3: 12px; --aya-esp-4: 16px;
+  --aya-esp-5: 24px; --aya-esp-6: 32px; --aya-esp-7: 48px; --aya-esp-8: 64px;
+  --aya-raio-sm: 10px;
+  --aya-raio: 18px;
+  --aya-raio-lg: 26px;
+  --aya-raio-pilula: 999px;
+  --aya-largura-texto: 42rem;
+  --aya-largura-app: 64rem;
+
+  --aya-transicao: 180ms ease;
+}
+
+/* ---------- Tema café (escuro, padrão) ---------- */
+:root,
+[data-aya-tema="cafe"] {
+  color-scheme: dark;
+  --aya-fundo: #171113;
+  --aya-fundo-gradiente: radial-gradient(ellipse 120% 70% at 50% -10%, #4a382f 0%, #241812 45%, #171113 100%);
+  --aya-superficie: rgba(255, 250, 246, 0.06);
+  --aya-superficie-forte: rgba(255, 250, 246, 0.10);
+  --aya-superficie-vinho: rgba(98, 5, 36, 0.38);
+  --aya-borda: rgba(234, 181, 151, 0.26);
+  --aya-borda-forte: rgba(234, 181, 151, 0.50);
+  --aya-vidro-blur: blur(16px) saturate(120%);
+  --aya-sombra: 0 18px 48px rgba(0, 0, 0, 0.38);
+  --aya-realce: inset 0 1px 0 rgba(255, 250, 246, 0.08);
+
+  --aya-texto: #fffaf6;            /* 17.99:1 */
+  --aya-texto-suave: #ead6cf;      /* 13.34:1 */
+  --aya-texto-discreto: #cdb7ae;   /*  9.75:1 */
+  --aya-destaque: #eab597;         /* champagne, 10.26:1 */
+  --aya-assinatura: #c9958a;       /* rose gold, 7.24:1 */
+  --aya-link: #eab597;
+  --aya-link-hover: #ffd6b6;
+  --aya-foco: #ffd6b6;
+  --aya-sucesso: #a9b58f;          /* musgo claro, 8.61:1 */
+  --aya-alerta: #ff9e8f;           /* 9.36:1 */
+
+  --aya-botao-fundo: rgba(201, 149, 138, 0.22);
+  --aya-botao-borda: rgba(201, 149, 138, 0.80);
+  --aya-botao-texto: #fffaf6;
+  --aya-botao-brilho: 0 0 28px rgba(201, 149, 138, 0.28);
+  --aya-campo-fundo: rgba(255, 250, 246, 0.05);
+}
+
+/* ---------- Tema linho (claro) ---------- */
+[data-aya-tema="linho"] {
+  color-scheme: light;
+  --aya-fundo: #fbf5ef;
+  --aya-fundo-gradiente: radial-gradient(ellipse 120% 70% at 50% -10%, #f1e4d8 0%, #fbf5ef 55%, #fbf5ef 100%);
+  --aya-superficie: rgba(255, 250, 246, 0.72);
+  --aya-superficie-forte: rgba(255, 250, 246, 0.92);
+  --aya-superficie-vinho: rgba(98, 5, 36, 0.06);
+  --aya-borda: rgba(138, 79, 67, 0.22);
+  --aya-borda-forte: rgba(138, 79, 67, 0.45);
+  --aya-vidro-blur: blur(14px) saturate(115%);
+  --aya-sombra: 0 14px 40px rgba(74, 56, 47, 0.12);
+  --aya-realce: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+  --aya-texto: #2a1d18;            /* 15.08:1 */
+  --aya-texto-suave: #5a463c;      /*  8.17:1 */
+  --aya-texto-discreto: #6e5649;   /*  6.28:1 */
+  --aya-destaque: #620524;         /* bordô, 12.39:1 */
+  --aya-assinatura: #8a4f43;       /* cobre escuro, 5.92:1 */
+  --aya-link: #7a3e33;
+  --aya-link-hover: #620524;
+  --aya-foco: #8a4f43;
+  --aya-sucesso: #4a5a32;          /* 6.93:1 */
+  --aya-alerta: #a3322a;           /* 6.37:1 */
+
+  --aya-botao-fundo: #c9958a;
+  --aya-botao-borda: #8a4f43;
+  --aya-botao-texto: #2a1d18;      /* 6.33:1 sobre o rose */
+  --aya-botao-brilho: 0 6px 18px rgba(138, 79, 67, 0.22);
+  --aya-campo-fundo: #fffaf6;
+}
+
+/* ---------- Base ---------- */
+html { -webkit-text-size-adjust: 100%; }
+body.aya, .aya-app {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--aya-fundo);
+  background-image: var(--aya-fundo-gradiente);
+  background-attachment: fixed;
+  color: var(--aya-texto);
+  font-family: var(--aya-font-texto);
+  font-size: var(--aya-fs-base);
+  line-height: var(--aya-lh-texto);
+  -webkit-font-smoothing: antialiased;
+}
+.aya-app *, .aya-app *::before, .aya-app *::after,
+body.aya *, body.aya *::before, body.aya *::after { box-sizing: border-box; }
+
+:where(body.aya, .aya-app) :where(h1, h2, h3, h4) {
+  font-family: var(--aya-font-titulo);
+  font-weight: 700;
+  line-height: var(--aya-lh-titulo);
+  color: var(--aya-texto);
+  margin: 0 0 var(--aya-esp-4);
+}
+:where(body.aya, .aya-app) h1 { font-size: var(--aya-fs-3xl); }
+:where(body.aya, .aya-app) h2 { font-size: var(--aya-fs-2xl); }
+:where(body.aya, .aya-app) h3 { font-size: var(--aya-fs-xl); }
+:where(body.aya, .aya-app) p { margin: 0 0 var(--aya-esp-4); }
+:where(body.aya, .aya-app) a { color: var(--aya-link); text-underline-offset: 3px; }
+:where(body.aya, .aya-app) a:hover { color: var(--aya-link-hover); }
+:where(body.aya, .aya-app) :focus-visible {
+  outline: 3px solid var(--aya-foco);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(body.aya, .aya-app) *, :where(body.aya, .aya-app) *::before, :where(body.aya, .aya-app) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,33 @@
+name: Publicar demo no GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir que o demo está atualizado
+        run: |
+          cp demo/index.html /tmp/demo-antes.html
+          python3 scripts/gerar-demo.py
+          diff -q /tmp/demo-antes.html demo/index.html || (echo "demo/index.html desatualizado: rode python3 scripts/gerar-demo.py" && exit 1)
+      - name: Testes do aya-storage
+        run: node tests/aya-storage.test.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

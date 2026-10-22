@@ -1,0 +1,285 @@
+/* aya-kit 1.0.0 — aya-components.css
+ * Componentes de interface. Depende de tokens.css (carregue antes).
+ * Todas as classes começam com .aya- para não colidir com o app.
+ */
+
+/* ---------- Estrutura ---------- */
+.aya-container {
+  width: 100%;
+  max-width: var(--aya-largura-app);
+  margin: 0 auto;
+  padding-block: var(--aya-esp-5) var(--aya-esp-7);
+  padding-left: max(var(--aya-esp-4), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--aya-esp-4), env(safe-area-inset-right, 0px));
+}
+.aya-texto-largura { max-width: var(--aya-largura-texto); }
+.aya-pilha { display: flex; flex-direction: column; gap: var(--aya-esp-4); }
+.aya-linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--aya-esp-3); }
+.aya-grade { display: grid; gap: var(--aya-esp-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+
+/* ---------- Texto de apoio ---------- */
+.aya-sobretitulo {
+  font-family: var(--aya-font-texto);
+  font-size: var(--aya-fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--aya-destaque);
+  margin: 0 0 var(--aya-esp-2);
+}
+.aya-assinatura {
+  font-family: var(--aya-font-assinatura);
+  font-weight: 400;
+  font-size: 2.1em;
+  line-height: 1.1;
+  color: var(--aya-assinatura);
+}
+.aya-suave { color: var(--aya-texto-suave); }
+.aya-discreto { color: var(--aya-texto-discreto); font-size: var(--aya-fs-sm); }
+
+/* ---------- Cartões de vidro ---------- */
+.aya-cartao {
+  background: var(--aya-superficie);
+  border: 1px solid var(--aya-borda);
+  border-radius: var(--aya-raio-lg);
+  box-shadow: var(--aya-sombra), var(--aya-realce);
+  -webkit-backdrop-filter: var(--aya-vidro-blur);
+  backdrop-filter: var(--aya-vidro-blur);
+  padding: var(--aya-esp-5);
+}
+.aya-cartao--vinho { background: var(--aya-superficie-vinho); }
+.aya-cartao--forte { background: var(--aya-superficie-forte); }
+.aya-cartao > :last-child { margin-bottom: 0; }
+
+/* ---------- Botões ---------- */
+.aya-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--aya-esp-2);
+  min-height: 48px;
+  padding: 0 var(--aya-esp-5);
+  border-radius: var(--aya-raio-pilula);
+  border: 1px solid var(--aya-botao-borda);
+  background: var(--aya-botao-fundo);
+  color: var(--aya-botao-texto);
+  box-shadow: var(--aya-botao-brilho);
+  font-family: var(--aya-font-texto);
+  font-size: var(--aya-fs-base);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--aya-transicao), box-shadow var(--aya-transicao), background var(--aya-transicao);
+}
+.aya-botao:hover { transform: translateY(-1px); color: var(--aya-botao-texto); }
+.aya-botao:active { transform: translateY(0); }
+.aya-botao[disabled], .aya-botao[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.aya-botao--secundario {
+  background: transparent;
+  border-color: var(--aya-borda-forte);
+  color: var(--aya-texto);
+  box-shadow: none;
+}
+.aya-botao--secundario:hover { color: var(--aya-texto); background: var(--aya-superficie); }
+.aya-botao--texto {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--aya-link);
+  padding: 0 var(--aya-esp-3);
+}
+.aya-botao--texto:hover { color: var(--aya-link-hover); }
+
+/* ---------- Campos ---------- */
+.aya-campo { display: flex; flex-direction: column; gap: var(--aya-esp-2); }
+.aya-campo > label, .aya-rotulo {
+  font-weight: 600;
+  font-size: var(--aya-fs-sm);
+  color: var(--aya-texto-suave);
+}
+.aya-campo input:not([type="radio"]):not([type="checkbox"]),
+.aya-campo textarea,
+.aya-campo select {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--aya-esp-3) var(--aya-esp-4);
+  border-radius: var(--aya-raio);
+  border: 1px solid var(--aya-borda-forte);
+  background: var(--aya-campo-fundo);
+  color: var(--aya-texto);
+  font-family: var(--aya-font-texto);
+  font-size: var(--aya-fs-base);
+  line-height: 1.5;
+}
+.aya-campo textarea { min-height: 7.5rem; resize: vertical; }
+.aya-campo input::placeholder, .aya-campo textarea::placeholder { color: var(--aya-texto-discreto); opacity: 1; }
+.aya-ajuda { font-size: var(--aya-fs-sm); color: var(--aya-texto-discreto); }
+
+/* Escala de escolha (ex.: 0 a 4), feita com radios reais */
+.aya-escala { display: flex; flex-wrap: wrap; gap: var(--aya-esp-2); border: 0; padding: 0; margin: 0; }
+.aya-escala legend { font-weight: 600; font-size: var(--aya-fs-sm); color: var(--aya-texto-suave); margin-bottom: var(--aya-esp-2); padding: 0; }
+.aya-escala label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 var(--aya-esp-4);
+  border-radius: var(--aya-raio-pilula);
+  border: 1px solid var(--aya-borda-forte);
+  background: var(--aya-campo-fundo);
+  color: var(--aya-texto);
+  cursor: pointer;
+}
+.aya-escala input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.aya-escala input:checked + span { font-weight: 700; }
+.aya-escala label:has(input:checked) { background: var(--aya-botao-fundo); border-color: var(--aya-botao-borda); color: var(--aya-botao-texto); }
+.aya-escala label:has(input:focus-visible) { outline: 3px solid var(--aya-foco); outline-offset: 3px; }
+
+/* ---------- Selos ---------- */
+.aya-selo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--aya-esp-2);
+  padding: 4px 12px;
+  border-radius: var(--aya-raio-pilula);
+  border: 1px solid var(--aya-borda-forte);
+  font-size: var(--aya-fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--aya-destaque);
+}
+
+/* ---------- Avisos ---------- */
+.aya-aviso {
+  display: flex;
+  gap: var(--aya-esp-3);
+  align-items: flex-start;
+  padding: var(--aya-esp-4);
+  border-radius: var(--aya-raio);
+  border: 1px solid var(--aya-borda);
+  background: var(--aya-superficie);
+  color: var(--aya-texto-suave);
+  font-size: var(--aya-fs-sm);
+}
+.aya-aviso strong { color: var(--aya-texto); }
+.aya-aviso--alerta { border-color: var(--aya-alerta); }
+.aya-aviso--alerta strong { color: var(--aya-alerta); }
+.aya-aviso--sucesso { border-color: var(--aya-sucesso); }
+.aya-aviso--sucesso strong { color: var(--aya-sucesso); }
+
+/* ---------- Progresso (trilhas, etapas) ---------- */
+.aya-progresso {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--aya-raio-pilula);
+  background: var(--aya-superficie-forte);
+  overflow: hidden;
+}
+.aya-progresso > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--aya-rose), var(--aya-champagne));
+}
+
+/* ---------- Divisor com raiz (motivo da árvore, usar com moderação) ---------- */
+.aya-divisor {
+  border: 0;
+  height: 1px;
+  margin: var(--aya-esp-6) 0;
+  background: linear-gradient(90deg, transparent, var(--aya-borda-forte), transparent);
+}
+
+/* ---------- Utilitário de leitor de tela ---------- */
+.aya-so-leitor {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0);
+  white-space: nowrap; border: 0;
+}
+
+/* ---------- Cabeçalho (html/aya-header.html, react/AyaHeader.tsx) ---------- */
+.aya-cab {
+  position: relative;
+  z-index: 2;
+  border-bottom: 1px solid var(--aya-borda);
+  background: var(--aya-superficie);
+  -webkit-backdrop-filter: var(--aya-vidro-blur);
+  backdrop-filter: var(--aya-vidro-blur);
+}
+.aya-cab__interno {
+  max-width: var(--aya-largura-app);
+  margin: 0 auto;
+  padding-block: var(--aya-esp-3);
+  padding-left: max(var(--aya-esp-4), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--aya-esp-4), env(safe-area-inset-right, 0px));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--aya-esp-3);
+}
+.aya-cab__marca { display: flex; align-items: center; gap: var(--aya-esp-3); min-width: 0; }
+.aya-cab__logo { width: 34px; height: 48px; object-fit: contain; flex: none; }
+.aya-cab__nomes { display: flex; flex-direction: column; min-width: 0; }
+.aya-cab__aya {
+  font-family: var(--aya-font-titulo);
+  font-weight: 700;
+  font-size: var(--aya-fs-lg);
+  line-height: 1.1;
+  color: var(--aya-texto);
+  letter-spacing: 0.02em;
+}
+.aya-cab__app {
+  font-family: var(--aya-font-titulo);
+  font-size: var(--aya-fs-xl);
+  line-height: 1.15;
+  color: var(--aya-destaque);
+  margin: 0;
+}
+/* Modo embutido: dentro da moldura do AyAClin o nome do app já aparece acima. */
+.aya-embutido .aya-cab__interno { padding-block: var(--aya-esp-2); }
+.aya-embutido .aya-cab__logo { width: 24px; height: 34px; }
+.aya-embutido .aya-cab__app { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.aya-embutido .aya-cab__aya { font-size: var(--aya-fs-base); }
+
+/* ---------- Rodapé de créditos (html/aya-footer.html, react/AyaFooter.tsx) ---------- */
+.aya-rodape {
+  margin-top: var(--aya-esp-8);
+  border-top: 1px solid var(--aya-borda);
+  background: var(--aya-superficie);
+  color: var(--aya-texto-suave);
+  font-size: var(--aya-fs-xs);
+  line-height: 1.6;
+}
+.aya-rodape__interno {
+  max-width: var(--aya-largura-app);
+  margin: 0 auto;
+  padding-block: var(--aya-esp-6) var(--aya-esp-7);
+  padding-left: max(var(--aya-esp-4), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--aya-esp-4), env(safe-area-inset-right, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: var(--aya-esp-4);
+}
+.aya-rodape p { margin: 0; }
+.aya-rodape__topo { display: flex; align-items: center; gap: var(--aya-esp-3); }
+.aya-rodape__logo { width: 26px; height: 38px; object-fit: contain; flex: none; }
+.aya-rodape__app { font-family: var(--aya-font-titulo); font-weight: 700; font-size: var(--aya-fs-base); color: var(--aya-texto); }
+.aya-rodape__creditos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--aya-esp-2);
+  padding: var(--aya-esp-4);
+  border: 1px solid var(--aya-borda);
+  border-radius: var(--aya-raio);
+}
+.aya-rodape__creditos strong { color: var(--aya-texto); font-weight: 700; }
+.aya-rodape__papel { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--aya-destaque); }
+.aya-rodape__crise { color: var(--aya-texto); }
+.aya-rodape__crise a { color: var(--aya-link); font-weight: 700; }
+.aya-rodape__versao { color: var(--aya-texto-discreto); }
