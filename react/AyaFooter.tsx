@@ -6,7 +6,7 @@
 import React from 'react';
 
 export interface AyaColaborador {
-  /** Nome completo, ex.: "Francisco Silva de Morais" */
+  /** Nome completo, ex.: "Alanne Raquel Fragoso de Farias" */
   nome: string;
   /** Profissão, ex.: "psicólogo", "nutricionista" */
   profissao: string;
